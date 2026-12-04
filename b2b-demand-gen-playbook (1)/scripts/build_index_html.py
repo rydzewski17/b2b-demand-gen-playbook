@@ -13,7 +13,7 @@ import json, re, pathlib, html
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 INDEX = ROOT / "index.html"
 SECTION_ORDER = ["root", "07-agent-playbooks", "01-foundations", "02-gtm-motions",
-                 "03-core-methodologies", "04-measurement-and-analytics", "05-sops", "06-templates"]
+                 "03-core-methodologies", "04-measurement-and-analytics", "05-sops", "06-templates", "08-email-and-marketing-automation"]
 ROOT_SHORT = {"README.md": "Overview & Master Index", "PLAYBOOK-MAP.md": "Visual Playbook Map & Selector",
               "GLOSSARY.md": "Glossary", "CONTRIBUTING.md": "Contributing & Governance"}
 ROOT_ORDER = ["README.md", "PLAYBOOK-MAP.md", "GLOSSARY.md", "CONTRIBUTING.md"]
@@ -61,6 +61,9 @@ def main():
 
 
 def apply_viewer_patches(page: str) -> str:
+    if "id: '08-email-and-marketing-automation'" not in page:
+        page = page.replace("{ id: '06-templates', label: '06. Templates', short: 'Templates', badge: '06' }",
+            "{ id: '06-templates', label: '06. Templates', short: 'Templates', badge: '06' },\n      { id: '08-email-and-marketing-automation', label: '08. Email & Marketing Automation', short: 'Email', badge: '08' }", 1)
     if "badge-est" in page:
         return page
     css = """    .badge-est {

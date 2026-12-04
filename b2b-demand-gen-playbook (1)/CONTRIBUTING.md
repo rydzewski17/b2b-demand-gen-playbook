@@ -48,7 +48,7 @@ Every contribution—whether adding a new playbook, updating a benchmark, or ref
 ## 3. File Naming & Taxonomy
 
 - Use lowercase kebab-case with two-digit numeric prefixes inside numbered directories: `01-topic-name.md`.
-- Keep top-level directories strictly aligned to the 6 core layers (`01-foundations` through `06-templates`).
+- Keep top-level directories strictly aligned to the core layers (`01-foundations` through `08-email-and-marketing-automation`).
 - When adding a new document:
   1. Add it to the master index in [README.md](README.md).
   2. Cross-link it from at least 2 related playbooks.
@@ -66,6 +66,7 @@ Every contribution—whether adding a new playbook, updating a benchmark, or ref
 | `03-core-methodologies/` | Channel & Growth Leads | Quarterly | Major platform/algorithm shifts, deliverability/privacy changes |
 | `04-measurement-and-analytics/` | Head of RevOps + Demand Gen | Quarterly | CRM schema changes, attribution recalibration, new MMM readout |
 | `05-sops/` & `06-templates/` | Ops & Functional Owners | Monthly / Continuous | Every post-mortem or SLA breach updates the relevant SOP |
+| `08-email-and-marketing-automation/` | Marketing Ops + Head of Outbound | Quarterly (rules) / Monthly (copy) | Mailbox-provider rule changes, new country, complaint spike, test results |
 
 ### Pull Request / Change Workflow
 1. **Small Fixes (typos, broken links, clarified benchmarks):** Submit directly with a clear summary of why the change improves accuracy.

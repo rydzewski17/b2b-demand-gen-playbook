@@ -32,6 +32,7 @@
 
 ## D
 
+- **DMARC / DKIM / SPF:** Email authentication standards. SPF lists servers allowed to send for a domain; DKIM signs messages; DMARC aligns them with the visible From domain and tells receivers how to treat failures. Required by major mailbox providers for high-volume senders. See 08-email-and-marketing-automation/02.
 - **Deal Gap:** In PB-24, the specific obstacle blocking an open opportunity's next stage: a missing buying-committee role, no business case, a security or IT review, a need for peer proof, or lost momentum.
 - **Dark Funnel / Dark Social:** Unattributed or un-trackable buyer research and peer-sharing channels—including private Slack/Discord communities, word-of-mouth referrals, DMs, podcasts, zero-click social feeds, and anonymous multi-device browsing—that standard UTM/cookie tracking mislabels as "Direct" or "Organic Branded Search."
 - **Declared Intent (Hand-Raiser):** A prospect who explicitly requests a commercial buying interaction (e.g., "Book a Demo," "Request Pricing," "Contact Sales," "Request Audit")—tracked separately from low-intent content downloads in a Split-Funnel architecture.
@@ -88,12 +89,14 @@
 
 ## O
 
+- **One-Click Unsubscribe:** An unsubscribe option exposed in the inbox interface through `List-Unsubscribe` headers (RFC 8058). Required by Gmail and Yahoo for bulk marketing mail, with opt-outs processed within two days.
 - **Owned Community:** A community the company builds and runs (for example a Slack group, forum, or executive council). Requires dedicated ownership; any sales use of member data requires explicit consent. See PB-27.
 - **Objection-Matched Recovery:** In PB-12, retargeting and email that answer the objection implied by the high-intent page a buyer abandoned (pricing, effort, or switching risk) instead of repeating the original call to action.
 - **OCT (Offline Conversion Tracking / Import):** Feeding verified downstream CRM milestones (SAL, SQO, Closed-Won + deal value) back into ad platforms (Google Ads via GCLID/GBRAID/WBRAID, LinkedIn CAPI, Meta CAPI) so bidding algorithms optimize for real revenue rather than cheap form fills.
 
 ## P
 
+- **Positive Reply Rate:** Interested or referral replies divided by delivered cold emails. The primary message metric for cold outreach; total reply rate includes opt-outs and is diagnostic only.
 - **Pipeline Coverage:** Ratio of open qualified pipeline closing in a period to the remaining new ARR quota for that period (minimum healthy ratio equals `1 / Win Rate` plus a 15–25% slippage buffer).
 - **Pipeline Velocity:** Rate at which qualified pipeline converts into Closed-Won revenue per day: `(Qualified Opps × Avg ACV × Win Rate) / Avg Sales Cycle Days`.
 - **PLG (Product-Led Growth):** GTM motion where the product itself—via freemium, free trial, interactive templates, or viral sharing—serves as the primary driver of user acquisition, activation, and expansion.
@@ -104,6 +107,7 @@
 
 ## R
 
+- **Reason to Write:** The trigger or insight that explains why a cold email is relevant to this person now (for example a hiring signal or new leader). See 08-email-and-marketing-automation/03 §4.
 - **Rented Community:** An existing community the company does not run (for example an industry Slack group or forum), where named employees participate under the community's own rules. See PB-26.
 - **Reverse Trial:** A PLG onboarding pattern that starts new signups on a time-boxed full-featured paid plan, then gracefully downgrades non-converters to a permanent free tier—capturing both free-trial urgency and freemium long-term nurture.
 - **RevOps (Revenue Operations):** Cross-functional operational backbone unifying Marketing, Sales, and Customer Success data models, routing, tooling, SLAs, and revenue analytics.

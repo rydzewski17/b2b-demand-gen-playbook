@@ -186,4 +186,4 @@ test:
 
 ## Related Playbooks & Templates
 
-- [PB-68](./68-multichannel-sequence-with-deliverability-guardrails.md) · [PB-69](./69-cold-email-infrastructure-and-deliverability.md) · [PB-110](./110-exp-ai-generated-account-research-brief-offer.md) · [PB-00: Schema & Lifecycle](./00-agent-playbook-schema-and-lifecycle.md) · [Playbook Map](../PLAYBOOK-MAP.md)
+- [PB-68](./68-multichannel-sequence-with-deliverability-guardrails.md) · [PB-69](./69-cold-email-infrastructure-and-deliverability.md) · [PB-110](./110-exp-ai-generated-account-research-brief-offer.md) · [Cold Outreach Email Strategy](../08-email-and-marketing-automation/03-cold-outreach-email-strategy.md) · [Deliverability & Compliance](../08-email-and-marketing-automation/02-deliverability-authentication-and-compliance.md) · [PB-00: Schema & Lifecycle](./00-agent-playbook-schema-and-lifecycle.md) · [Playbook Map](../PLAYBOOK-MAP.md)

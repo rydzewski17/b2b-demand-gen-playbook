@@ -454,4 +454,4 @@ An agent must state the label every time it recommends a play, and must describe
 ## Related
 
 - [PB-00: Schema, Autonomy & Lifecycle](07-agent-playbooks/00-agent-playbook-schema-and-lifecycle.md) · [README](README.md) · [GLOSSARY](GLOSSARY.md)
-- [Motion Selection Matrix](02-gtm-motions/05-motion-selection-matrix.md) · [Demand Creation vs. Capture](01-foundations/01-demand-creation-vs-capture.md)
+- [Email & Marketing Automation section](08-email-and-marketing-automation/03-cold-outreach-email-strategy.md) (cold outreach, deliverability, nurture) · [Motion Selection Matrix](02-gtm-motions/05-motion-selection-matrix.md) · [Demand Creation vs. Capture](01-foundations/01-demand-creation-vs-capture.md)

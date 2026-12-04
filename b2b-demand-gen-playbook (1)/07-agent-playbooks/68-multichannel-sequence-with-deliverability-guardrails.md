@@ -168,6 +168,6 @@ measurement:
 
 ## Related Playbooks & Templates
 
-- [PB-69](./69-cold-email-infrastructure-and-deliverability.md) · [PB-70](./70-exp-ai-researched-outbound-with-human-review.md) · [PB-64](./64-hiring-signal-outbound.md) · [PB-00: Schema & Lifecycle](./00-agent-playbook-schema-and-lifecycle.md) · [Playbook Map](../PLAYBOOK-MAP.md)
+- [PB-69](./69-cold-email-infrastructure-and-deliverability.md) · [PB-70](./70-exp-ai-researched-outbound-with-human-review.md) · [PB-64](./64-hiring-signal-outbound.md) · [Cold Outreach Email Strategy](../08-email-and-marketing-automation/03-cold-outreach-email-strategy.md) · [Deliverability & Compliance](../08-email-and-marketing-automation/02-deliverability-authentication-and-compliance.md) · [PB-00: Schema & Lifecycle](./00-agent-playbook-schema-and-lifecycle.md) · [Playbook Map](../PLAYBOOK-MAP.md)
 
 **Sources (platform facts):** Google, [Email sender guidelines](https://support.google.com/a/answer/81126)

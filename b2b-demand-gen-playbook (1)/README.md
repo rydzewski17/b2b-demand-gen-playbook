@@ -22,6 +22,7 @@ flowchart TD
     A["04. Measurement & Analytics\nHybrid Attribution • Incrementality/MMM • Split-Funnel SLAs • Experiments"]
     O["05. Operating SOPs\nWeekly Cadence • Launch QA • Signal Ops • Creative Sprints • Routing"]
     T["06. Operational Templates\nICP Canvas • QBR Plan • ABX Brief • UTM Taxonomy • Funnel Blueprint"]
+    E["08. Email & Marketing Automation\nCold Outreach • Deliverability & Compliance • Nurture • Copy Library • AI Guardrails"]
 
     F --> M
     M --> C
@@ -29,6 +30,7 @@ flowchart TD
     P --> A
     A --> O
     O --> T
+    P --> E
     A -. "Revenue Feedback & Graduation Loop" .-> P
     A -. "Capital Reallocation Loop" .-> F
 ```
@@ -258,6 +260,16 @@ Each playbook has an entry level and a Basic → Advanced → Expert section. Th
 - [112. `[EXPERIMENTAL]` AI Pre-Publish Claim & Brand Compliance Checker](07-agent-playbooks/112-exp-ai-claim-compliance-checker.md) — *Advanced.* An agent checks every ad, page, and email against the claim-evidence library and brand rules before publishing, and the test measures errors caught versus human review alone.
 - [52. `[EXPERIMENTAL]` Agent-Ready Website: Machine-Readable Pricing, Docs & Product Facts](07-agent-playbooks/52-exp-agent-ready-website.md) — *Expert.* Make product facts, pricing, security, and docs easy for AI agents and assistants to read accurately, and test whether that raises accurate AI recommendations and agent-sourced traffic.
 - [70. `[EXPERIMENTAL]` AI-Researched 1:1 Outbound with Human Review (AI SDR, Supervised)](07-agent-playbooks/70-exp-ai-researched-outbound-with-human-review.md) — *Advanced.* Let an AI agent research accounts and draft personalized outreach, with a human approving every message, and test against human-only outreach.
+
+### 08. Email & Marketing Automation (`08-email-and-marketing-automation/`)
+- [01. Email Program Architecture & Marketing Automation](08-email-and-marketing-automation/01-email-program-architecture-and-marketing-automation.md) — Email streams, system ownership, lifecycle stages, orchestration rules, flow building blocks, and governance.
+- [02. Deliverability, Authentication & Compliance](08-email-and-marketing-automation/02-deliverability-authentication-and-compliance.md) — SPF/DKIM/DMARC, Gmail/Yahoo/Outlook sender rules, domain strategy, list hygiene, and CAN-SPAM/CASL/PECR/GDPR summaries with sources.
+- [03. Cold Outreach Email Strategy](08-email-and-marketing-automation/03-cold-outreach-email-strategy.md) — **Centerpiece:** who to email, the reason to write, anatomy of a good cold email, personalization levels, asks, sequences, reply handling, volume discipline, testing, and agent rules.
+- [04. Cold Email Copy Library & Teardowns](08-email-and-marketing-automation/04-cold-email-copy-library-and-teardowns.md) — Ten first-touch templates by trigger, follow-ups, subject lines, before/after teardowns, and reply templates.
+- [05. Lifecycle & Nurture Email Programs](08-email-and-marketing-automation/05-lifecycle-and-nurture-email-programs.md) — Program catalog from welcome to renewal, nurture writing rules, a six-email example, and behavior branching.
+- [06. Email Copywriting Standards](08-email-and-marketing-automation/06-email-copywriting-standards.md) — Five tests every email must pass, subject lines, body rules, claims, tokens, accessibility, and a pre-send QA checklist.
+- [07. Email Testing & Measurement](08-email-and-marketing-automation/07-email-testing-and-measurement.md) — Why opens are unreliable, metric hierarchy by stream, A/B rules, holdouts, attribution caveats, and a weekly dashboard.
+- [08. AI-Assisted Email & Agent Guardrails](08-email-and-marketing-automation/08-ai-assisted-email-and-agent-guardrails.md) — What agents may do, draft-review-send workflow, hard rules, draft QA checks, and a prompt skeleton.
 
 ### Reference Guides
 - [PLAYBOOK-MAP.md](PLAYBOOK-MAP.md) — **Start here for the agent playbooks:** visual funnel map, selection decision tree, playbook handoffs, comparison matrix, and maturity sequencing.

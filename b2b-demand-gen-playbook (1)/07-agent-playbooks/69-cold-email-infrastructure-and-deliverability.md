@@ -167,6 +167,6 @@ measurement:
 
 ## Related Playbooks & Templates
 
-- [PB-68](./68-multichannel-sequence-with-deliverability-guardrails.md) · [PB-60](./60-owned-newsletter-as-media-asset.md) · [PB-25](./25-quality-gated-content-syndication.md) · [PB-00: Schema & Lifecycle](./00-agent-playbook-schema-and-lifecycle.md) · [Playbook Map](../PLAYBOOK-MAP.md)
+- [PB-68](./68-multichannel-sequence-with-deliverability-guardrails.md) · [PB-60](./60-owned-newsletter-as-media-asset.md) · [PB-25](./25-quality-gated-content-syndication.md) · [Cold Outreach Email Strategy](../08-email-and-marketing-automation/03-cold-outreach-email-strategy.md) · [Deliverability & Compliance](../08-email-and-marketing-automation/02-deliverability-authentication-and-compliance.md) · [PB-00: Schema & Lifecycle](./00-agent-playbook-schema-and-lifecycle.md) · [Playbook Map](../PLAYBOOK-MAP.md)
 
 **Sources (platform facts):** Google, [Email sender guidelines](https://support.google.com/a/answer/81126) · Google, [Postmaster Tools dashboards](https://support.google.com/mail/answer/14668346)
