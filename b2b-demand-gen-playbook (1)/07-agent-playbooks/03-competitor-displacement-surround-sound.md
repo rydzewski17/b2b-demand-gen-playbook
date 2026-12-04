@@ -1,6 +1,6 @@
 # `[PROVEN]` PB-03: Competitor Displacement Surround-Sound Funnel
 
-> **Playbook ID:** `PB-03` | **Lifecycle Status:** `PROVEN` (Core 80% Budget Eligible) | **Best Fit Motions:** Mid-Market Sales-Led ($20K–$150K ACV), Enterprise ABM ($100K+ ACV), High-Velocity SMB ($10K–$30K ACV) in Mature/Crowded Categories | **Autonomy Tier:** `L3` (Autonomous Technographic/G2 Sync, Search Negative Hygiene, Incumbent Audience Routing & Tracking QA; HITL Approval on Competitive Claims, Legal/Trademark Review & Contract Buyout Offers) | **Minimum Viable Budget:** $10,000–$15,000/mo across Search + LinkedIn + YouTube + Meta
+> **Playbook ID:** `PB-03` | **Lifecycle Status:** `PROVEN` (Core 80% Budget Eligible) | **Best Fit Motions:** Mid-Market Sales-Led ($20K–$150K ACV), Enterprise ABM ($100K+ ACV), High-Velocity SMB ($10K–$30K ACV) in Mature/Crowded Categories | **Autonomy Tier:** `L3` (Autonomous Technographic/G2 Sync, Search Negative Hygiene, Incumbent Audience Routing & Tracking QA; HITL Approval on Competitive Claims, Legal/Trademark Review & Contract Buyout Offers) | **Minimum Viable Budget:** $10,000–$15,000/mo across Search + LinkedIn + YouTube + Meta | **Category:** Search & Paid Capture | **Entry Level:** Advanced
 
 ---
 
@@ -295,6 +295,27 @@ Once tagged into `comp_A` or `comp_B`, the buyer (and their full buying committe
 3. **Forgetting Competitor Employee & Existing Customer Exclusions:** Failing to exclude competitor domains/IPs wastes budget and tips off rival PMM teams to launch counter-campaigns; failing to exclude your own customers creates awkward account-management escalations.
 4. **Pitching Displacement 10 Months Before Renewal With Zero Buyout Path:** Technographic outreach that ignores contract timing gets polite *"reach back out in Q4"* brush-offs. Pair early signals with light LinkedIn/YouTube surround sound, and fire intensive SDR/TCO pushes inside the **45–120 day pre-renewal window** (or offer contract-overlap credits).
 5. **Running Competitor Ads Without Sales Battlecard Alignment:** Generating 40 competitive demos for AEs who don't know `Comp A`'s exact pricing traps or migration mechanics tanks competitive win rate. Always pass `competitor_evaluated` into CRM with auto-attached battlecards.
+
+---
+
+## Maturity Levels: Basic → Advanced → Expert
+
+```mermaid
+flowchart LR
+    L1["Level 1: Basic\nComparison pages + competitor search"]
+    L2["Level 2: Advanced\nSurround-sound sequence"]
+    L3["Level 3: Expert\nRenewal-timed displacement"]
+    L1 -- "Move up" --> L2
+    L2 -- "Move up" --> L3
+```
+
+| Level | What you run | What it requires | Move up when |
+| :--- | :--- | :--- | :--- |
+| **1. Basic** | Honest comparison pages and exact-match competitor search terms. | Legal-reviewed pages. | Competitor traffic converts to meetings. |
+| **2. Advanced** | Incumbent tagging and 30-day switch-proof sequence across channels; migration assessment offer. | Technographic or self-reported incumbent data. | Switch assessments produce SQOs. |
+| **3. Expert** | Renewal-window timing (PB-13, PB-66), review-site comparison intent (PB-32), and win-loss feedback (PB-98). | Renewal estimates; intent data. | Top level. |
+
+**Rule for agents:** run the highest level whose requirements are fully met. Do not skip a level: each one produces the data and habits the next one depends on.
 
 ---
 

@@ -1,6 +1,6 @@
 # `[PROVEN]` PB-06: Live Teardown Workshop → 4-Cohort Attendance Waterfall → Hand-Raiser Conversion
 
-> **Status:** `[PROVEN]` | **Playbook ID:** `PB-06` | **GTM Motions:** Mid-Market Sales-Led, Enterprise ABM, B2B Advisory & Hybrid PLG/PLS (`$20K – $250K+ ACV`) | **Primary Owner:** Demand Gen / Field & Events Lead + Solutions Engineering + RevOps | **Recommended Autonomy:** `L3` Multi-Layer Supervised Orchestration | **Min Campaign Budget:** `$8K – $35K / workshop` (`1–2` Live Workshops/Month)
+> **Status:** `[PROVEN]` | **Playbook ID:** `PB-06` | **GTM Motions:** Mid-Market Sales-Led, Enterprise ABM, B2B Advisory & Hybrid PLG/PLS (`$20K – $250K+ ACV`) | **Primary Owner:** Demand Gen / Field & Events Lead + Solutions Engineering + RevOps | **Recommended Autonomy:** `L3` Multi-Layer Supervised Orchestration | **Min Campaign Budget:** `$8K – $35K / workshop` (`1–2` Live Workshops/Month) | **Category:** Events & Field | **Entry Level:** Basic
 
 ---
 
@@ -368,6 +368,27 @@ All Cohort A/D emails, 14-day Hand-Raiser ads, and in-replay CTAs drive to `/lp/
 4. **Missing Replay Watch-Depth Tracking (Losing `Cohort D`):** Hosting the replay on an untracked YouTube Unlisted link where you have zero visibility into *who* watched `>= 50%`. You completely miss the `35%–50%` of buyers who consume the teardown asynchronously. *Fix:* Host every replay on **Wistia, Goldcast, or Vimeo Enterprise** with known-visitor email pass-through (`?wemail=`) wired directly to your Warehouse -> CRM auto-graduation webhook.
 5. **Fake Scarcity Countdown Timers on the Stage 3 LP:** Slapping a counterfeit *"Offer expires in 04:59!"* JavaScript timer onto a B2B engineering teardown page destroys credibility with skeptical VP/Architect buyers. *Fix:* Tie the weekly slot counter (`"4 of 12 SE Teardown Slots Open This Week"`) to real Solutions Engineer round-robin calendar availability—genuine capacity constraint converts without eroding trust.
 6. **Promoting 4–6 Weeks Too Early:** Driving paid registrations 35 days before the event yields cheap CPLs on paper but craters live attendance below `22%` because executives' calendars shift completely in a month. *Fix:* Concentrate `85%+` of paid acquisition spend inside a tight **`10–14 day` pre-event sprint**, peaking between `T-7` and `T-2` days.
+
+---
+
+## Maturity Levels: Basic → Advanced → Expert
+
+```mermaid
+flowchart LR
+    L1["Level 1: Basic\nLive session + replay"]
+    L2["Level 2: Advanced\n4-cohort follow-up"]
+    L3["Level 3: Expert\nSeries with account plans"]
+    L1 -- "Move up" --> L2
+    L2 -- "Move up" --> L3
+```
+
+| Level | What you run | What it requires | Move up when |
+| :--- | :--- | :--- | :--- |
+| **1. Basic** | Monthly live teardown with replay email to all registrants. | Speaker; webinar tool. | Attendance and replay views measurable. |
+| **2. Advanced** | Four-cohort split (high-intent live, passive live, replay, no-show) with distinct follow-up and clips. | Poll and attendance data in CRM. | Cohorts differ in SQO rate. |
+| **3. Expert** | Series aligned to PB-23 account stages; Tier 1 attendees routed to PB-16 or PB-24. | Account stages. | Top level. |
+
+**Rule for agents:** run the highest level whose requirements are fully met. Do not skip a level: each one produces the data and habits the next one depends on.
 
 ---
 

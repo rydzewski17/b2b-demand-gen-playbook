@@ -1,6 +1,6 @@
 # `[PROVEN]` PB-04: LinkedIn Thought Leader Waterfall → Buying-Committee Saturation → Hand-Raiser Harvest
 
-> **Status:** `[PROVEN]` | **Playbook ID:** `PB-04` | **GTM Motions:** Enterprise ABM, Mid-Market Sales-Led & Hybrid ABX (`$30K – $350K+ ACV`) | **Primary Owner:** Head of Demand Gen / Paid Media Lead + RevOps + ABX Pod | **Recommended Autonomy:** `L3` Multi-Layer Supervised Orchestration | **Min Monthly Budget:** `$15K – $60K+/mo` (`>= 400` Named Tier 1/2 Accounts)
+> **Status:** `[PROVEN]` | **Playbook ID:** `PB-04` | **GTM Motions:** Enterprise ABM, Mid-Market Sales-Led & Hybrid ABX (`$30K – $350K+ ACV`) | **Primary Owner:** Head of Demand Gen / Paid Media Lead + RevOps + ABX Pod | **Recommended Autonomy:** `L3` Multi-Layer Supervised Orchestration | **Min Monthly Budget:** `$15K – $60K+/mo` (`>= 400` Named Tier 1/2 Accounts) | **Category:** ABM & Enterprise | **Entry Level:** Advanced
 
 ---
 
@@ -396,6 +396,27 @@ Once an account crosses `Account_Engagement_Score >= 60`, do **not** only retarg
 4. **Evaluating Zero-Click TLAs on Last-Click LinkedIn ROAS:** Demand Gen leadership panics at Day 21 because LinkedIn Campaign Manager shows `$0` last-click pipeline on Stage 1 TLAs and kills the top of the waterfall. *Fix:* Hold out `15%–20%` of comparable Tier 1/2 accounts as a clean **control cohort** and measure incremental Opportunity Creation, Branded Search lift, RLSA SQO rate, and SRA mentions at Day 60–90.
 5. **Forgetting to Suppress Open Opportunities from Hand-Raiser Ads:** Showing *"Book a Custom Architecture Teardown"* ads to an account already in Stage 3 procurement wastes budget and makes your marketing team look disconnected from your AE. *Fix:* Automate daily CRM suppression of `Stage >= 2` accounts from Stage 1 and Stage 3 Harvest campaigns—shifting them into a lightweight **Deal-Acceleration Proof** track (security, CFO payback, implementation speed) until Closed-Won.
 6. **Stale TLA Creative Causing High Frequency Burnout:** Running the same 2 executive posts to a 500-account list for 4 months until frequency hits `12x` and executives hide your ads. *Fix:* Enforce a strict `3 imp/member/7d` frequency cap, rotate in `2–3` fresh organic high-performers every `28 days`, and only sponsor posts that already proved organic resonance (`>= 3%` organic engagement).
+
+---
+
+## Maturity Levels: Basic → Advanced → Expert
+
+```mermaid
+flowchart LR
+    L1["Level 1: Basic\nExec posts + Thought Leader Ads"]
+    L2["Level 2: Advanced\nEngagement gate + committee ads"]
+    L3["Level 3: Expert\nPB-23 orchestration"]
+    L1 -- "Move up" --> L2
+    L2 -- "Move up" --> L3
+```
+
+| Level | What you run | What it requires | Move up when |
+| :--- | :--- | :--- | :--- |
+| **1. Basic** | Executive posts (PB-54) amplified to TAL with Thought Leader Ads. | Executive content; TAL. | Account engagement measurable. |
+| **2. Advanced** | Account engagement threshold gate; role-segmented committee ads; RLSA for engaged accounts. | Account matching; audiences above 300 members. | Engaged accounts open opportunities at a higher rate than non-engaged. |
+| **3. Expert** | Run inside PB-23 tiers and stages with control accounts; hand to PB-24 on opportunity. | PB-23 measurement. | Top level. |
+
+**Rule for agents:** run the highest level whose requirements are fully met. Do not skip a level: each one produces the data and habits the next one depends on.
 
 ---
 

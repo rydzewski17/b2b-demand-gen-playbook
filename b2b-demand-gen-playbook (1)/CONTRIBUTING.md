@@ -13,6 +13,8 @@ Every contribution—whether adding a new playbook, updating a benchmark, or ref
 3. **Include Failure Modes:** Every strategic playbook must include a **Common Failure Modes / Anti-Patterns** section describing how teams typically misapply the methodology at scale.
 4. **Directional Benchmarks Only:** Label quantitative benchmarks as directional ranges (e.g., `35–60%`) and note dependencies (segment, ACV, geography) rather than claiming universal constants.
 5. **Pure Markdown & Portable Diagrams:** Keep all documentation in standard GitHub Flavored Markdown (`.md`) with Mermaid diagrams (`flowchart`, `sequenceDiagram`, `stateDiagram-v2`, `erDiagram`, `xychart-beta`). Quote Mermaid labels containing parentheses, brackets, or special characters.
+6. **Diagrams Must Render in Both Places:** The bundled `index.html` viewer draws only `flowchart` and `sequenceDiagram` blocks. Use those two types in agent playbooks and in `PLAYBOOK-MAP.md`. Write every node label in double quotes, use `\n` for line breaks, keep one edge per line, and avoid semicolons and `#` inside diagram text.
+7. **Evidence Labels:** Agent playbooks carry `ESTABLISHED`, `EXPERIMENTAL`, or `PROVEN` per [PB-00 §2](07-agent-playbooks/00-agent-playbook-schema-and-lifecycle.md). Every numeric threshold without a cited source is marked as a planning assumption.
 
 ---
 
@@ -29,6 +31,13 @@ Every contribution—whether adding a new playbook, updating a benchmark, or ref
 ### Standard Operating Procedures (`05-sops/`)
 - Top metadata header including **Owner**, **SLA / Cadence**, and **Prerequisites**.
 - Actionable step-by-step checklists (`- [ ]`), explicit inputs/outputs, tool-agnostic workflow logic, and clear **Escalation / Exception Handling** rules.
+
+### Agent Playbooks (`07-agent-playbooks/`)
+- Title starts with the evidence label: `` `[ESTABLISHED]` ``, `` `[EXPERIMENTAL]` ``, or `` `[PROVEN]` ``.
+- Required sections: Evidence Basis table; Thesis or Hypothesis; When to Choose; Required Inputs (pre-flight checklist); Architecture diagram; Audiences, Triggers & Thresholds; Branch Logic diagram; a coordination `sequenceDiagram`; Hand-Raiser Path; Exclusions & Fatigue Controls; Measurement & Attribution Caveats; Test Plan (with pass / fail / inconclusive rules for experiments); Adapting the Play; Failure Modes; Next Decision; YAML Spec; Related links including [PLAYBOOK-MAP.md](PLAYBOOK-MAP.md).
+- Header also declares **Category** (one of the 13 in `PLAYBOOK-MAP.md`) and **Entry Level** (Basic, Advanced, or Expert).
+- Every playbook includes a **Maturity Levels: Basic → Advanced → Expert** section: what you run at each level, what it requires, and when to move up. Levels that do not apply say so explicitly ("Not applicable at Basic") with the prerequisite to reach the next level.
+- Add every new playbook to the PB-00 master index, the README index, and the catalog and level matrix in `PLAYBOOK-MAP.md`.
 
 ### Templates (`06-templates/`)
 - Immediately copy-pasteable into Markdown, Notion, Confluence, or Google Docs.
@@ -64,4 +73,5 @@ Every contribution—whether adding a new playbook, updating a benchmark, or ref
    - What GTM problem or gap this addresses
    - Which GTM motions and personas it targets
    - Evidence / real-world operating experience backing the methodology
-3. **Link & Diagram Verification:** Before merging, verify all relative links resolve and all Mermaid blocks render cleanly without syntax errors.
+3. **Rebuild the Viewer:** After any Markdown change, run `python3 scripts/build_index_html.py` so `index.html` matches the files.
+4. **Link & Diagram Verification:** Before merging, verify all relative links resolve and all Mermaid blocks render cleanly without syntax errors.

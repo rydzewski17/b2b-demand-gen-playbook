@@ -6,6 +6,7 @@
 
 ## A
 
+- **Advocacy Ladder:** In PB-15, an ordered set of customer asks (review, approved quote, case study, reference call, referral intro, speaker) where each rung is asked only after the customer agreed to the previous one.
 - **ABM / ABX (Account-Based Marketing / Account-Based Experience):** GTM architecture that coordinates marketing, sales, and customer success around a defined set of named target accounts rather than individual leads. ABX expands traditional ABM across the entire customer lifecycle (acquisition, onboarding, expansion, advocacy) and structures execution into **1:1 (Strategic)**, **1:Few (Cluster/Vertical)**, and **1:Many (Programmatic)** tiers.
 - **ACV (Annual Contract Value):** Normalized annual recurring revenue value of a customer contract, excluding one-time implementation fees.
 - **Adstock:** The carryover or lagged decay effect of advertising exposure—recognizing that impressions delivered in Week 1 continue influencing buyer memory and conversions in Weeks 2–8+.
@@ -20,6 +21,9 @@
 
 ## C
 
+- **Content Syndication:** Paying a publisher or vendor network to distribute an asset to a filtered audience and deliver the contact details of people who download it, with recorded consent. In PB-25, syndicated contacts are validated before entering the CRM, kept in a separate nurture lane, and never routed to sales on the download alone.
+- **Counted View (YouTube):** A video ad view that the platform bills or counts under its view definition: 30 seconds (or an engagement) on skippable in-stream, and 10 seconds on Shorts and in-feed. Audience lists are built from counted views, not impressions, so the definition sets who enters a pool.
+
 - **CAC Payback Period:** Number of months of gross-margin-adjusted recurring revenue required to recover the fully loaded Customer Acquisition Cost.
 - **CAPI (Conversions API):** Server-side event ingestion (Meta, LinkedIn, Google Enhanced Conversions) that sends verified CRM/conversion events directly from your server/warehouse to ad platforms, improving match quality and resisting browser cookie loss.
 - **Category Entry Point (CEP):** A specific real-world trigger, pain moment, or buying situation (e.g., "failed SOC 2 audit," "missed pipeline target") that prompts a buyer to think of a product category and recall brands mentally linked to that cue.
@@ -28,12 +32,17 @@
 
 ## D
 
+- **Deal Gap:** In PB-24, the specific obstacle blocking an open opportunity's next stage: a missing buying-committee role, no business case, a security or IT review, a need for peer proof, or lost momentum.
 - **Dark Funnel / Dark Social:** Unattributed or un-trackable buyer research and peer-sharing channels—including private Slack/Discord communities, word-of-mouth referrals, DMs, podcasts, zero-click social feeds, and anonymous multi-device browsing—that standard UTM/cookie tracking mislabels as "Direct" or "Organic Branded Search."
 - **Declared Intent (Hand-Raiser):** A prospect who explicitly requests a commercial buying interaction (e.g., "Book a Demo," "Request Pricing," "Contact Sales," "Request Audit")—tracked separately from low-intent content downloads in a Split-Funnel architecture.
 - **Demand Capture:** Marketing and sales programs designed to intercept and convert the ~5% of your TAM currently in-market and actively evaluating solutions.
 - **Demand Creation:** Marketing programs designed to build mental availability, reframe pain, and earn Day-1 shortlist preference among the ~95% of your TAM currently out-of-market.
 
 ## E
+
+- **Entry Level:** The lowest maturity level (Basic, Advanced, or Expert) at which a playbook makes sense to start. Declared in every playbook header.
+- **Established (Playbook Label):** A playbook whose mechanics are documented by platforms or are standard practice, but whose numeric thresholds are planning defaults not yet validated by live data. See PB-00 §2.
+- **Engaged View:** A YouTube ad interaction, such as a click on a call-to-action or a like, that the platform can count toward a view or an engagement conversion. Engaged-view counts depend on settings and should be reported separately from counted views.
 
 - **Enrichment Waterfall:** Sequential querying of multiple B2B data providers (e.g., Provider A -> Provider B -> Provider C -> LLM web verification) inside an orchestration layer (e.g., Clay) to maximize firmographic, contact, and email-verification coverage while minimizing credit cost.
 
@@ -44,6 +53,8 @@
 
 ## H
 
+- **Holdout (Audience):** A randomly assigned share of an audience that is excluded from a specific set of media, so its outcomes can be compared with the exposed group. In PB-11, the holdout is kept out of mid-step paid media while the rest of the account's marketing continues.
+
 - **Hybrid Attribution:** A 3-pillar measurement architecture combining **Self-Reported Attribution (SRA)**, **Software Multi-Touch Attribution (MTA)**, and **Blended / Incrementality Analytics** to triangulate true channel contribution.
 
 ## I
@@ -53,11 +64,15 @@
 
 ## L
 
+- **Loss-Reason Trigger:** In PB-13, the event that removes the specific reason a deal was lost (for example a competitor renewal window, a new budget cycle, or a shipped feature), used to time win-back outreach.
 - **Lead-to-Account (L2A) Matching:** Automated RevOps process that matches incoming inbound leads (via email domain, company name, enrichment) to existing CRM Account records so routing respects account ownership, ABM tiering, and open opportunities.
 - **LTV:CAC:** Ratio of Lifetime Gross Margin Value of a customer to the Fully Loaded Customer Acquisition Cost (healthy B2B SaaS target: `>= 3:1`).
 
 ## M
 
+- **Maturity Level (Basic / Advanced / Expert):** How much capability a playbook run needs. Basic uses standard tools and manual review; Advanced adds CRM integration, server-side tracking, and controls; Expert adds account-level data, automation within caps, and incrementality measurement. See PLAYBOOK-MAP.md §0.
+- **MQA (Marketing-Qualified Account):** An account whose engagement score crosses an agreed threshold and that has taken at least one high-intent action (for example a demo request or pricing visit by a known role). Score alone does not make an MQA. See PB-23.
+- **Multithreading:** Engaging several members of a buying committee on one deal so the deal does not depend on a single contact. See PB-24.
 - **Magic Number:** SaaS GTM efficiency metric measuring annualized net new ARR generated per dollar of prior-quarter Sales & Marketing spend (`(Net New ARR × 4) / Prior Quarter S&M Spend`).
 - **Marginal CPA / Marginal Cost per SQO:** The cost to acquire the *next incremental* SQO when scaling a channel's spend, which rises sharply once a channel hits its diminishing returns / saturation curve.
 - **Marketing Engaged (Track 2):** Prospects or accounts interacting with ungated content, webinars, events, or tools without declaring active buying intent—nurtured or aggregated into buying-group signals rather than sent directly to demo SLA queues.
@@ -73,6 +88,8 @@
 
 ## O
 
+- **Owned Community:** A community the company builds and runs (for example a Slack group, forum, or executive council). Requires dedicated ownership; any sales use of member data requires explicit consent. See PB-27.
+- **Objection-Matched Recovery:** In PB-12, retargeting and email that answer the objection implied by the high-intent page a buyer abandoned (pricing, effort, or switching risk) instead of repeating the original call to action.
 - **OCT (Offline Conversion Tracking / Import):** Feeding verified downstream CRM milestones (SAL, SQO, Closed-Won + deal value) back into ad platforms (Google Ads via GCLID/GBRAID/WBRAID, LinkedIn CAPI, Meta CAPI) so bidding algorithms optimize for real revenue rather than cheap form fills.
 
 ## P
@@ -87,6 +104,7 @@
 
 ## R
 
+- **Rented Community:** An existing community the company does not run (for example an industry Slack group or forum), where named employees participate under the community's own rules. See PB-26.
 - **Reverse Trial:** A PLG onboarding pattern that starts new signups on a time-boxed full-featured paid plan, then gracefully downgrades non-converters to a permanent free tier—capturing both free-trial urgency and freemium long-term nurture.
 - **RevOps (Revenue Operations):** Cross-functional operational backbone unifying Marketing, Sales, and Customer Success data models, routing, tooling, SLAs, and revenue analytics.
 - **RLSA (Remarketing Lists for Search Ads):** Applying first-party website, YouTube, or CRM Customer Match audience segments to Google Search campaigns to bid more aggressively or serve tailored ad copy when known ICP accounts search high-intent keywords.
@@ -103,6 +121,8 @@
 - **SRA (Self-Reported Attribution):** A required, open-text form field ("How did you hear about us?") on high-intent conversion forms that captures dark-social and word-of-mouth demand sources invisible to software tracking.
 
 ## T
+
+- **Tier A / Tier B (Video Pool):** In PB-01, Tier A is the 50%-viewer pool (played at least half of Video 2) that receives full mid-step media. Tier B is a site-engaged pool without the 50% view, which receives limited channels only.
 
 - **TAM / SAM / SOM:** Total Addressable Market (all ICP accounts globally), Serviceable Addressable Market (accounts reachable given geography/compliance/language), and Serviceable Obtainable Market (realistic near-term target capture).
 - **Thought Leader Ads (TLA):** Paid LinkedIn ad format that sponsors organic posts published from individual executive or SME personal profiles rather than a corporate brand page, typically achieving significantly higher trust, engagement, and lower CPM/CPC.

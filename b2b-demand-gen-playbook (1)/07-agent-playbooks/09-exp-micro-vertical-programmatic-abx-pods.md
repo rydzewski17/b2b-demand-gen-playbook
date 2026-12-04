@@ -1,6 +1,6 @@
 # `[EXPERIMENTAL]` PB-09: AI-Generated Micro-Vertical Programmatic Funnels (1:Few at 1:Many Scale)
 
-> **Status:** `[EXPERIMENTAL]` — Frontier Agentic Playbook (Evidence-Gated Programmatic ABX) | **Applies to:** Horizontal/Multi-Vertical B2B SaaS, Mid-Market & Enterprise ABX (`$25K–$250K ACV`, serving 5–30 distinct sub-verticals) | **Primary Owner:** ABX / Demand Generation Lead + Product Marketing + RevOps | **Autonomy Tier:** `L3 Supervised Kit Generation & Automated Lifecycle Governance` | **Review Cadence:** Bi-Weekly (Pod Pacing, CPM & Engagement Floor) / Monthly (Graduation vs. Sunset Board)
+> **Status:** `[EXPERIMENTAL]` — Frontier Agentic Playbook (Evidence-Gated Programmatic ABX) | **Applies to:** Horizontal/Multi-Vertical B2B SaaS, Mid-Market & Enterprise ABX (`$25K–$250K ACV`, serving 5–30 distinct sub-verticals) | **Primary Owner:** ABX / Demand Generation Lead + Product Marketing + RevOps | **Autonomy Tier:** `L3 Supervised Kit Generation & Automated Lifecycle Governance` | **Review Cadence:** Bi-Weekly (Pod Pacing, CPM & Engagement Floor) / Monthly (Graduation vs. Sunset Board) | **Category:** ABM & Enterprise | **Entry Level:** Expert
 
 ---
 
@@ -251,6 +251,27 @@ The `PB-09` programmatic pod system graduates from `[EXPERIMENTAL]` to `[PROVEN]
 | **4. Fabricated Compliance or Customer Claims** | Agent writes *"HIPAA-certified for 50+ DSOs"* when product only supports BAA on Enterprise tier with 2 healthcare customers. | Unconstrained LLM synthesis outside an evidence contract. | Enforce strict `claim_id` binding + mandatory PMM/Legal HITL gate for regulated verticals. |
 | **5. Pod-to-Pod Cannibalization & Auction Self-Bidding** | Two pods (*"FinTech Payments"* and *"Digital Banking"*) both target the same 80 accounts, inflating CPMs and splitting attribution. | Overlapping NAICS/keyword clustering without central deduplication. | Lock every account to one unique `pod_id` in `warehouse.abx_account_pod_registry` prior to audience push. |
 | **6. Programmatic SEO Index Bloat** | Spinning up and abandoning 25 ephemeral micro-vertical LPs creates near-duplicate indexed pages that drag down core site rankings. | All experimental LPs launched indexable by default. | Launch every experimental pod LP as `noindex, follow`; only flip to `index, follow` upon Evergreen Graduation, and `301` redirect sunsetted pods cleanly. |
+
+---
+
+## Maturity Levels: Basic → Advanced → Expert
+
+```mermaid
+flowchart LR
+    L1["Level 1: Basic\nNot applicable"]
+    L2["Level 2: Advanced\nOne vertical pod pilot"]
+    L3["Level 3: Expert\nPod portfolio with pruning"]
+    L1 -- "Move up" --> L2
+    L2 -- "Move up" --> L3
+```
+
+| Level | What you run | What it requires | Move up when |
+| :--- | :--- | :--- | :--- |
+| **1. Basic** | Not applicable at Basic. | n/a | Verified customer evidence per vertical exists. |
+| **2. Advanced** | One micro-vertical pod (150-500 accounts) with evidence-gated pages and outreach kit for 30 days. | Evidence store; reviewer. | Pod beats control accounts. |
+| **3. Expert** | Portfolio of pods with graduation and sunset rules inside PB-23 Tier 2. | Pod operations. | Top level. |
+
+**Rule for agents:** run the highest level whose requirements are fully met. Do not skip a level: each one produces the data and habits the next one depends on.
 
 ---
 

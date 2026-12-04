@@ -1,6 +1,6 @@
 # `[EXPERIMENTAL]` PB-08: AI Search (GEO/LLM Referral) -> Dedicated Proof Retargeting & Capture Flywheel
 
-> **Status:** `[EXPERIMENTAL]` — Frontier Agentic Playbook (High-Velocity Emerging Channel) | **Applies to:** All B2B SaaS, Infrastructure, DevTools & Category Challengers with Active Buyer Evaluation in AI Answer Engines | **Primary Owner:** Head of Demand Generation + Content/GEO Lead + RevOps | **Autonomy Tier:** `L2–L3 Supervised Orchestration` | **Review Cadence:** Bi-Weekly (Citation Share, sGTM Detection & Pool Fill) / Monthly (SRA Triangulation & Retargeting Holdout Lift)
+> **Status:** `[EXPERIMENTAL]` — Frontier Agentic Playbook (High-Velocity Emerging Channel) | **Applies to:** All B2B SaaS, Infrastructure, DevTools & Category Challengers with Active Buyer Evaluation in AI Answer Engines | **Primary Owner:** Head of Demand Generation + Content/GEO Lead + RevOps | **Autonomy Tier:** `L2–L3 Supervised Orchestration` | **Review Cadence:** Bi-Weekly (Citation Share, sGTM Detection & Pool Fill) / Monthly (SRA Triangulation & Retargeting Holdout Lift) | **Category:** AI-Native Experiments | **Entry Level:** Advanced
 
 ---
 
@@ -248,6 +248,27 @@ agent_playbook_spec:
 | **4. LLM Citation Hallucination of Outdated Pricing/Specs** | Buyers arrive via Perplexity expecting a discontinued free tier or wrong integration, causing high bounce or frustrated AE calls. | LLMs retrieve stale third-party review summaries or outdated blog posts with higher crawl weight than your pricing page. | Run weekly 50-prompt factual accuracy probes (`CB-03`), publish clean canonical `/pricing` and `/specs` JSON-LD tables, and proactively update G2/Capterra/Docs profiles. |
 | **5. Chasing Informational GEO Vanity Mentions** | Brand share-of-citation rises 40%, but zero incremental demos or SQOs materialize. | Content team optimized glossary definitions (*"what is ETL?"*) instead of commercial shortlist prompts (*"best ETL for Snowflake HIPAA"*). | Restrict Stage 1 prompt panel to **commercial evaluation, comparison, and technical constraint prompts** tied directly to Stage-2 SQO feedback. |
 | **6. Creepy Personalization Backlash** | Buyers screenshot *"Saw you came from Claude!"* banner and mock it on LinkedIn/X. | Over-literal dynamic copy injection. | Enforce `forbid_explicit_referrer_greeting: true` in the YAML spec; elevate neutral, high-trust proof (sandbox, benchmarks, architecture specs) instead. |
+
+---
+
+## Maturity Levels: Basic → Advanced → Expert
+
+```mermaid
+flowchart LR
+    L1["Level 1: Basic\nDetect AI referrals"]
+    L2["Level 2: Advanced\nShortlist proof page + retargeting"]
+    L3["Level 3: Expert\nWith PB-51 and PB-52"]
+    L1 -- "Move up" --> L2
+    L2 -- "Move up" --> L3
+```
+
+| Level | What you run | What it requires | Move up when |
+| :--- | :--- | :--- | :--- |
+| **1. Basic** | Detect AI-assistant referrals in analytics and add an SRA option for AI assistants. | Analytics access. | AI referral volume is measurable. |
+| **2. Advanced** | Dedicated shortlist proof page and neutral retargeting for AI-referred visitors; holdout. | sGTM referrer capture. | Holdout shows lift. |
+| **3. Expert** | Combined with AI answer share-of-voice (PB-51) and agent-ready site (PB-52). | Both programs running. | Top level. |
+
+**Rule for agents:** run the highest level whose requirements are fully met. Do not skip a level: each one produces the data and habits the next one depends on.
 
 ---
 
