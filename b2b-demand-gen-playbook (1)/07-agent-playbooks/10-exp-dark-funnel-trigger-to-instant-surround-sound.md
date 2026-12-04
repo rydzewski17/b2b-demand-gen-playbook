@@ -1,6 +1,6 @@
 # `[EXPERIMENTAL]` PB-10: Real-Time Buying-Signal Spike -> 72-Hour Multi-Channel Surround-Sound Blitz
 
-> **Status:** `[EXPERIMENTAL]` — Frontier Agentic Playbook (Real-Time Signal-to-Surround-Sound ABX) | **Applies to:** Mid-Market & Enterprise Sales-Led / Hybrid ABX (`$30K–$300K+ ACV`, Tier 1 & Tier 2 Named Account Lists) | **Primary Owner:** ABX / RevOps Lead + Paid Media Lead + SDR Manager | **Autonomy Tier:** `L3 Automated Signal-to-Air-Cover + HITL Day-3 Outreach` | **Review Cadence:** Weekly (Trigger Hygiene, Delivery Latency & SDR SLA Compliance) / Monthly (Holdout Meeting-Velocity & SQO Lift)
+> **Status:** `[EXPERIMENTAL]` — Frontier Agentic Playbook (Real-Time Signal-to-Surround-Sound ABX) | **Applies to:** Mid-Market & Enterprise Sales-Led / Hybrid ABX (`$30K–$300K+ ACV`, Tier 1 & Tier 2 Named Account Lists) | **Primary Owner:** ABX / RevOps Lead + Paid Media Lead + SDR Manager | **Autonomy Tier:** `L3 Automated Signal-to-Air-Cover + HITL Day-3 Outreach` | **Review Cadence:** Weekly (Trigger Hygiene, Delivery Latency & SDR SLA Compliance) / Monthly (Holdout Meeting-Velocity & SQO Lift) | **Category:** Signal-Based Outbound | **Entry Level:** Expert
 
 ---
 
@@ -255,6 +255,27 @@ agent_playbook_spec:
 | **4. Unharvested Air Cover (SDR Drop-Off)** | Paid channels deliver 85% buying-committee reach by Hour 72, but SDRs take 6 days to follow up—missing the attention window. | SDRs overwhelmed by competing static cold-call lists. | Enforce `<= 5` blitz accounts/SDR/week cap, push instant 1-click Slack/CRM Action Cards with pre-drafted copy, and run `CB-03` intake throttling. |
 | **5. Zombie Blitzes & Open-Opp Collision** | Account books a demo on Day 4 or hits Stage 3 procurement, yet keeps seeing top-of-funnel `"Explore Our Platform"` blitz ads for 3 weeks. | Batch weekly CSV audience uploads instead of real-time webhook eviction. | Wire event-driven CRM webhooks for `< 1 hour` eviction on `Meeting_Booked` -> `Deal_Acceleration_Proof` plus a nightly `CB-04` Day-14 sweep. |
 | **6. No Control Holdout (Illusion of Causality)** | Team celebrates 28% meeting rate on `Score >= 80` accounts without realizing high-intent accounts already book at 22% with SDR outreach alone. | Measuring raw conversion rate without an un-blitzed control slice. | Maintain a mandatory **25% randomized control holdout** (receiving identical Day-3 SDR outreach without 72h paid/LP blitz) until graduation proves true incremental speed and SQO lift. |
+
+---
+
+## Maturity Levels: Basic → Advanced → Expert
+
+```mermaid
+flowchart LR
+    L1["Level 1: Basic\nNot applicable"]
+    L2["Level 2: Advanced\nManual 72h blitz on spikes"]
+    L3["Level 3: Expert\nAutomated blitz with holdout"]
+    L1 -- "Move up" --> L2
+    L2 -- "Move up" --> L3
+```
+
+| Level | What you run | What it requires | Move up when |
+| :--- | :--- | :--- | :--- |
+| **1. Basic** | Not applicable at Basic; use single signals (PB-63 to PB-66). | n/a | Composite signal score exists. |
+| **2. Advanced** | Human-triggered 72-hour multichannel blitz on validated spikes; Day-3 outreach. | Signal stack; channel coordination. | Spiking accounts show lift vs holdout. |
+| **3. Expert** | Automated blitz launch within caps; holdout maintained; signal weights from PB-67 lift results. | Rules engine; holdout. | Top level. |
+
+**Rule for agents:** run the highest level whose requirements are fully met. Do not skip a level: each one produces the data and habits the next one depends on.
 
 ---
 

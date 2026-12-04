@@ -1,6 +1,6 @@
 # `[PROVEN]` PB-05: Google Search Intent Ladder → Engaged-Scroll Segmentation → RLSA & Multi-Channel Closure
 
-> **Status:** `[PROVEN]` | **Playbook ID:** `PB-05` | **GTM Motions:** Mid-Market Sales-Led, High-Velocity SMB & PLG/PLS (`$10K – $120K ACV`) | **Primary Owner:** Paid Search & Growth Lead + Web/CRO + RevOps | **Recommended Autonomy:** `L3` Multi-Layer Supervised Orchestration (`L4` Eligible at `>= 100` SQOs/mo) | **Min Monthly Budget:** `$12K – $80K+/mo`
+> **Status:** `[PROVEN]` | **Playbook ID:** `PB-05` | **GTM Motions:** Mid-Market Sales-Led, High-Velocity SMB & PLG/PLS (`$10K – $120K ACV`) | **Primary Owner:** Paid Search & Growth Lead + Web/CRO + RevOps | **Recommended Autonomy:** `L3` Multi-Layer Supervised Orchestration (`L4` Eligible at `>= 100` SQOs/mo) | **Min Monthly Budget:** `$12K – $80K+/mo` | **Category:** Search & Paid Capture | **Entry Level:** Basic
 
 ---
 
@@ -386,6 +386,27 @@ Structure Google Search as **Single-Theme Ad Groups (STAGs)** of `3–8` tightly
 4. **Sending Mid-Funnel Problem Queries to a Cold `"Book a Demo"` Wall:** A buyer searching `"soc2 audit evidence checklist"` is not ready for a 30-minute sales discovery call; forcing a hard demo wall drives an `88%` bounce rate and wastes `$18/click`. *Fix:* Route Rung 1 problem queries strictly to ungated **Diagnostic / Interactive Guide LPs**, harvest engagement via sGTM, and close them 7–30 days later through RLSA and retargeting proof.
 5. **Broken `gclid` Persistence Across Subdomains or Multi-Session Returns:** A buyer clicks a Google ad on `www.domain.com/lp/diagnostic`, clicks to `app.domain.com` or returns 12 days later via direct URL, and `gclid` is lost—blinding OCT uploads. *Fix:* Store `gclid`, `gbraid`, and `wbraid` in a root-domain first-party server cookie (`Domain=.yourdomain.com`, `90-day` TTL) via sGTM and copy into both hidden form fields and Enhanced Conversions (SHA-256 email).
 6. **RLSA Audience Below Google's Minimum Search Size (`< 1,000` Active Users):** Small niche B2B sites build a tight `14-day` RLSA list of only `400` users, causing Google Search RLSA to silently serve zero impressions. *Fix:* Use a `45-day` membership duration for Search RLSA (`PB05_Engaged_Searchers_45d`), combine paid + organic engaged visitors meeting the exact same sGTM scroll/time gate, and supplement with CRM Customer Match lists (`>= 1,000` matched contacts).
+
+---
+
+## Maturity Levels: Basic → Advanced → Expert
+
+```mermaid
+flowchart LR
+    L1["Level 1: Basic\nExact/phrase BOFU search"]
+    L2["Level 2: Advanced\nEngagement-gated RLSA"]
+    L3["Level 3: Expert\nValue-weighted OCT bidding"]
+    L1 -- "Move up" --> L2
+    L2 -- "Move up" --> L3
+```
+
+| Level | What you run | What it requires | Move up when |
+| :--- | :--- | :--- | :--- |
+| **1. Basic** | Exact and phrase match on high-intent terms with tight negatives and message-matched pages. | Search account; landing pages. | Conversions tracked to CRM. |
+| **2. Advanced** | Engaged-scroll gate audiences, RLSA bid layers, cross-channel proof retargeting. | sGTM; audiences. | Offline conversions flow daily. |
+| **3. Expert** | Value-weighted offline conversion bidding on SQO and revenue; PMax only per PB-30. | Revenue-loop imports. | Top level. |
+
+**Rule for agents:** run the highest level whose requirements are fully met. Do not skip a level: each one produces the data and habits the next one depends on.
 
 ---
 

@@ -1,6 +1,6 @@
 # `[PROVEN]` PB-02: Interactive Tool / Grader Magnet → Score-Segmented Retargeting & Email Blitz
 
-> **Playbook ID:** `PB-02` | **Lifecycle Status:** `PROVEN` (Core 80% Budget Eligible) | **Best Fit Motions:** PLG/PLS, High-Velocity SMB ($8K–$30K ACV), Mid-Market Sales-Led ($25K–$100K ACV), B2B Advisory | **Autonomy Tier:** `L3` (Autonomous Score-Band Audience Routing, Paid Pacing, Tracking QA & Email/Retargeting Sync; HITL Approval on Scoring Algorithm Changes & New Diagnostic Offers) | **Minimum Viable Budget:** $8,000–$12,000/mo Paid Media (or $4,000/mo Retargeting-Only when paired with high-volume Organic/SEO Tool Traffic)
+> **Playbook ID:** `PB-02` | **Lifecycle Status:** `PROVEN` (Core 80% Budget Eligible) | **Best Fit Motions:** PLG/PLS, High-Velocity SMB ($8K–$30K ACV), Mid-Market Sales-Led ($25K–$100K ACV), B2B Advisory | **Autonomy Tier:** `L3` (Autonomous Score-Band Audience Routing, Paid Pacing, Tracking QA & Email/Retargeting Sync; HITL Approval on Scoring Algorithm Changes & New Diagnostic Offers) | **Minimum Viable Budget:** $8,000–$12,000/mo Paid Media (or $4,000/mo Retargeting-Only when paired with high-volume Organic/SEO Tool Traffic) | **Category:** Content, SEO & AI Search | **Entry Level:** Advanced
 
 ---
 
@@ -313,6 +313,27 @@ When the buyer unlocks the full report (or interacts on-page via known session),
 3. **Feeding Raw Tool Unlocks to Automated Bidding (`tCPA`):** Telling Google or Meta that every raw calculator submit equals a `$100` conversion trains the algorithm to hunt the cheapest clickers on earth. Always gate optimization events on **Tier 1/2 ICP-verified unlocks** and **CRM Stage 2 SQOs**.
 4. **Leaking PII in Stage 3 Pre-Fill URLs:** Passing `?email=jane@acme.com&revenue=50M` in email or ad redirect URLs leaks sensitive customer data to browser history, proxy logs, and third-party scripts (violating GDPR/SOC 2). Always use an **opaque signed session token**.
 5. **AEs Ignoring the Calculator Payload on the Call:** If a buyer spends 3 minutes entering stack metrics and the AE opens with *"So, what does your company do?"*, trust evaporates instantly. Enforce mandatory CRM briefing card display + 15-minute speed-to-lead QA.
+
+---
+
+## Maturity Levels: Basic → Advanced → Expert
+
+```mermaid
+flowchart LR
+    L1["Level 1: Basic\nSimple calculator + email"]
+    L2["Level 2: Advanced\nScore bands + retargeting"]
+    L3["Level 3: Expert\nPre-filled demo + PB-23 scores"]
+    L1 -- "Move up" --> L2
+    L2 -- "Move up" --> L3
+```
+
+| Level | What you run | What it requires | Move up when |
+| :--- | :--- | :--- | :--- |
+| **1. Basic** | One ungated calculator with an emailed result and a simple next step. | Calculator build; email. | Tool use and email capture measurable. |
+| **2. Advanced** | Score bands mapped to gap-matched email and retargeting; pre-filled demo page. | Score logic; retargeting audiences. | Score bands differ in SQO rate. |
+| **3. Expert** | Scores feed account scoring (PB-23) and personalized follow-up; benchmark comparison (PB-45). | Scoring pipeline. | Top level. |
+
+**Rule for agents:** run the highest level whose requirements are fully met. Do not skip a level: each one produces the data and habits the next one depends on.
 
 ---
 

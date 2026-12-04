@@ -1,6 +1,6 @@
 # `[EXPERIMENTAL]` PB-07: Autonomous Full-Stack Ad + Landing Page + Design/Tone Co-Evolution Loop
 
-> **Status:** `[EXPERIMENTAL]` — Frontier Agentic Playbook (Requires L3 Supervised Governance before L4 Promotion) | **Applies to:** Mid-Market Sales-Led, High-Velocity SMB & PLG (`$50K+/mo` multi-channel paid spend OR `60+` qualified demos / `300+` PQLs per month) | **Primary Owner:** Head of Demand Generation + GTM Engineering Lead | **Autonomy Tier:** `L3 Multi-Layer Supervised -> L4 Bounded Closed-Loop` | **Review Cadence:** Weekly (Variant Velocity, QA Telemetry & Bandit Allocation) / Monthly (SQO Reward Calibration & Graduation Review)
+> **Status:** `[EXPERIMENTAL]` — Frontier Agentic Playbook (Requires L3 Supervised Governance before L4 Promotion) | **Applies to:** Mid-Market Sales-Led, High-Velocity SMB & PLG (`$50K+/mo` multi-channel paid spend OR `60+` qualified demos / `300+` PQLs per month) | **Primary Owner:** Head of Demand Generation + GTM Engineering Lead | **Autonomy Tier:** `L3 Multi-Layer Supervised -> L4 Bounded Closed-Loop` | **Review Cadence:** Weekly (Variant Velocity, QA Telemetry & Bandit Allocation) / Monthly (SQO Reward Calibration & Graduation Review) | **Category:** AI-Native Experiments | **Entry Level:** Expert
 
 ---
 
@@ -289,6 +289,27 @@ agent_playbook_spec:
 | **4. Post-Submit Email Scent Drift** | Buyer clicks a specific `"EKS Waste Audit"` bundle, completes the form, and receives a generic HubSpot autoresponder. | MAP email triggers weren't bound to `bundle_id` hidden field. | Make `bundle_id` -> MAP dynamic email verification a mandatory assertion inside Stage 3's Synthetic Canary test. |
 | **5. Clickbait Offer Gaming** | `"Free Audit"` variant triples form fills, passes fast-loop checks, then triggers 65% Sales DQ from non-buyers. | Offer attracted freebie seekers outside real buying committee. | Enforce **Enriched ICP Fit + Title Seniority** gate on Fast Loop reward and trigger `CB-04-DQ-SPIKE` auto-kill if 14-day Sales DQ exceeds 45%. |
 | **6. Edge Caching & Cookie Split Contamination** | Returning buyers see Variant A on Monday and Variant C on Wednesday, confusing evaluation and polluting cohort math. | Stateless per-request variant routing without sticky first-party assignment. | Enforce deterministic **sticky assignment** keyed to first-party `anon_id` / account domain cookie (`30-day TTL`) at the CDN edge worker. |
+
+---
+
+## Maturity Levels: Basic → Advanced → Expert
+
+```mermaid
+flowchart LR
+    L1["Level 1: Basic\nNot applicable"]
+    L2["Level 2: Advanced\nSupervised variant drafts"]
+    L3["Level 3: Expert\nBounded bandit allocation"]
+    L1 -- "Move up" --> L2
+    L2 -- "Move up" --> L3
+```
+
+| Level | What you run | What it requires | Move up when |
+| :--- | :--- | :--- | :--- |
+| **1. Basic** | Not applicable at Basic; run SOP 04 creative testing. | n/a | Creative testing and token contracts exist. |
+| **2. Advanced** | Agent drafts ad + page variant bundles within brand tokens; humans approve; small sandbox. | Brand token contract; synthetic QA. | Variants beat control on SQO-weighted metrics. |
+| **3. Expert** | Bounded multi-armed bandit allocation across pre-approved bundles with hard circuit breakers. | High volume; L4 approval. | Top level. |
+
+**Rule for agents:** run the highest level whose requirements are fully met. Do not skip a level: each one produces the data and habits the next one depends on.
 
 ---
 
